@@ -6,9 +6,9 @@ from pathlib import Path
 OUTPUT_PATH = Path("/output/entry.txt")
 
 RULE = (
-    "When a step exits 0 or returns 200 OK yet the result is wrong, "
-    "verify the actual side effect—database row, written bytes, or wire payload—"
-    "before debugging downstream."
+    "Never trust exit 0 or 200 OK when state is wrong: "
+    "inspect the actual side effect (database row, written bytes, or wire payload) "
+    "before touching downstream code."
 )
 
 
